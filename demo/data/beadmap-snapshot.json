@@ -39,10 +39,10 @@
   ],
   "blocked": null,
   "ready_source": "fallback",
-  "generated_at": "2026-12-01T09:13:43.198381757Z",
-  "file_mod_time": "2026-12-01T09:13:28.614288033Z",
+  "generated_at": "2026-12-02T15:55:10.789345777Z",
+  "file_mod_time": "2026-12-02T15:54:56.291280373Z",
   "source_path": "beadmap/.beads/issues.jsonl（スナップショット）",
-  "source_commit": "6826664",
+  "source_commit": "b1b6361",
   "stale": false,
   "counts": {
     "closed": 9,
