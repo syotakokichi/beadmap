@@ -147,10 +147,10 @@
   "ready": null,
   "blocked": null,
   "ready_source": "",
-  "generated_at": "2026-12-06T01:27:25.842213193Z",
-  "file_mod_time": "2026-12-06T01:27:14.459405394Z",
+  "generated_at": "2026-12-07T01:43:19.079105543Z",
+  "file_mod_time": "2026-12-07T01:43:07.966843695Z",
   "source_path": "beadmap/.beads/issues.jsonl（スナップショット）",
-  "source_commit": "77a6ca9",
+  "source_commit": "029d462",
   "stale": false,
   "counts": {
     "closed": 9,
